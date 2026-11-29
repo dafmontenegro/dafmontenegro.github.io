@@ -4,13 +4,13 @@ description: "“What happens up on that screen means something.” Jack Conrad,
 summary: "\"It's not a low art, you know. I want you to know that. What I do means something to millions of people. My folks didn't have the money or the education to go to the theater... And you know what? There's beauty there. What happens up on that screen means something.\" Jack Conrad"
 date: 2024-10-12
 weight: 20
-lastmod: 2026-11-27
+lastmod: 2026-11-29
 featureAlt: "Manny from Babylon"
 coverAlt: "Manny from Babylon"
 coverCaption: "Manny from Babylon"
 thumbnailAlt: "Manny from Babylon"
 categories: ["cinema"]
-tags: ["babylon", "chainsaw-man", "memories-of-murder", "planet-of-the-apes", "everything-everywhere-all-at-once", "lego-batman", "the-devil-all-the-time", "green-book", "top-gun-maverick", "dolemite-is-my-name", "spy-x-family", "puss-in-boots", "la-la-land", "a-knight-of-the-seven-kingdoms", "arcane", "the-founder", "se7en"]
+tags: ["babylon", "chainsaw-man", "memories-of-murder", "planet-of-the-apes", "everything-everywhere-all-at-once", "lego-batman", "the-devil-all-the-time", "green-book", "top-gun-maverick", "dolemite-is-my-name", "spy-x-family", "puss-in-boots", "la-la-land", "a-knight-of-the-seven-kingdoms", "arcane", "the-founder", "se7en", "macario", "the-green-knight", "i-robot"]
 ---
 I want to start with something that ***Jack Conrad says in Babylon*** about what cinema is; something that, for me, **embodies** its *true essence*: something **beautiful** and **magical**... something **full of meaning**.
 
@@ -45,6 +45,7 @@ This movie has a special review on my blog, which you can find at [/blog/memorie
 - **Planet of the Apes (2011 - 2017): Rise, Dawn, and War**
 - **The Last Duel (2021):**  I am fascinated by the way the three stories are told and how they intertwine in the end.
 - **Joker (2019):** only the first one, Folie à Deux **is trashy**.
+- **Macario (1960).** A hungry man, one turkey and three guests: the Devil, God and Death. Its cave of candles is one of the most beautiful scenes I have ever seen.
 
 ---
 
@@ -70,6 +71,7 @@ This movie has a special review on my blog, which you can find at [/blog/memorie
 - **Life of Pi (2012):** Did Richard Parker exist?
 - **Planet of the Apes (2011 - 2014): Rise, and Dawn**
 - **The Last Samurai (2003)**
+- **The Green Knight (2021).** Not a perfect film, but I love its colors and what it says about being a knight. Its ending kept me thinking for days.
 
 ---
 
@@ -96,6 +98,7 @@ This movie has a special review on my blog, which you can find at [/blog/memorie
 ### Honorable Mentions:
 - **Dune: Part Two (2024):** the part one is sleepy 💤
 - **Avatar (2009):** It's my mom's favorite movie and the first movie we saw together in 3D.
+- **I, Robot (2004).** What makes us human, asked by a machine.
 
 ---
 
