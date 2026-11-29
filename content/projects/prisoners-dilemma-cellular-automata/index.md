@@ -3,7 +3,7 @@ title: "Prisoners-Dilemma-Cellular-Automata"
 description: "A Python project on cooperation and competition in the Prisoner’s Dilemma, using cellular automata and classic strategies like Tit For Tat."
 summary: "A Python project that explores the dynamics of cooperation and competition through the lens of game theory. Employing cellular automata and classic tactics like Tit For Tat, the project investigates the performance of various strategies in the context of the Prisoner's Dilemma."
 date: 2024-03-29
-lastmod: 2024-10-18
+lastmod: 2026-11-29
 featureAlt: "Prisoner's Dilemma Illustration from Wireless Philosophy"
 coverAlt: "Prisoner's Dilemma Illustration from Wireless Philosophy"
 coverCaption: "Prisoner's Dilemma Illustration from Wireless Philosophy"
@@ -117,11 +117,11 @@ All this means that the 8 bits of the anti-automaton **are all 0** and that it c
 
 ### 2.3 Tit For Tat Rule
 
-For the creation of the Tit For Tat as a rule, a new class was created that inherits from the Rule class. Essentially, **Tit For Tat is rule 70**, as it corresponds to cooperating in all binary states that end in one.
+For the creation of the Tit For Tat as a rule, a new class was created that inherits from the Rule class. Essentially, **Tit For Tat is rule 170**, as it corresponds to cooperating in all binary states that end in one.
 
 |                           |  111  |  110  |  101  |  100  |  011  |  010  |  001  |  000  |
 | :-----------------------: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **rule 70 (Tit For Tat)** |   1   |   0   |   1   |   0   |   1   |   0   |   1   |   0   |
+| **rule 170 (Tit For Tat)** |   1   |   0   |   1   |   0   |   1   |   0   |   1   |   0   |
 
 > As mentioned before, Tit For Tat always starts by cooperating, so it can only begin with the binary states it recognizes as cooperation: **111, 101, 011, 001.** In other words, the x8 game mode in Tit For Tat is equivalent to playing with only four rules or x4. In a very similar way, the x64 mode actually corresponds to the x32 mode, which pairs the four aforementioned binary states with the eight possible states of the opponent.
 
@@ -518,7 +518,7 @@ prisoners_dilemmax8.tit_for_tat(performancex8[1]["best"])
 
 I firmly stand by the belief that **Tit For Tat is the best strategy**, not only because in essence Tit For Tat is not a cellular automata (so it is natural to note that competition goes both ways without any guarantee), but also because ***I love Tit For Tat as a philosophy of life***.
 
-What motivated me to do this project were not only the **four success qualities** developed by Robert Axelrod in his research, but also the fascinating conclusion of how ***cooperation can be, in some contexts, the most important differentiator;*** not to mention that the most successful strategies were not those that sought to take advantage of their opponent, but those that **understood that mutual benefit can always take us further.** An example of this in this project is **the anti-automata which performed terribly in all tests** even though it was supposed to have the winning strategy.
+What motivated me to do this project were not only the **four success qualities** developed by Robert Axelrod in his research, but also the fascinating conclusion of how ***cooperation can be, in some contexts, the most important differentiator;*** not to mention that the most successful strategies were not those that sought to take advantage of their opponent, but those that **understood that mutual benefit can always take us further.** An example of this in this project is **the anti-automata, which starts near the top** (10th of the 256 rules in the first round of the x64 games, 6th in the x8 games) **and then falls as the rules it feeds on are eliminated, never reaching the final rounds,** even though it was supposed to have the winning strategy.
 
 So, beyond this simulation, ***I love to keep the idea that where we all win, we also win ourselves***, and not as popularly believed that in order to win, the other must lose. **Cooperation is one of the things that I am most passionate about studying in life,** so thank you for reading about this small project, and don't hesitate that in the future we will be able to cooperate together **not only to achieve a common good, but to achieve a general good.**
 
