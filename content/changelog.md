@@ -14,6 +14,9 @@ A timeline of updates outlining new features, content, and enhancements made to 
 
 | Date       | Area                            | Info |
 | ---------- | ------------------------------- | ---- |
+| 2026-11-29 | [Mi Amigo Melquiades](/spaces/mi-amigo-melquiades/) | The channel's address on YouTube now carries its name: @UnLugarLejosDelRuido. Every link to the channel on the site points there |
+| 2026-11-29 | [Projects](/projects/prisoners-dilemma-cellular-automata/) | Two corrections in the cellular automata project: Tit For Tat is rule 170, as in the code (the text said 70), and the anti-automata does not do badly in every test: it starts near the top and falls as the rules it feeds on are eliminated |
+| 2026-11-29 | [Cinema](/spaces/cinema/) | Three films join the list: Macario (1960), beside my favorite masterpiece, The Green Knight (2021), among the adventure epics, and I, Robot (2004), among the sci-fi epics |
 | 2026-11-27 | [Cinema](/spaces/cinema/) | Memories of Murder and Se7en now link their videos on my YouTube channel, next to their posts |
 | 2026-11-27 | [Blog](/blog/memories-of-murder/) | The Memories of Murder post is now also a video, "Memories of Murder: la película que miró a su asesino", narrated by me in Spanish on my YouTube channel and shown inside the post |
 | 2026-11-26 | [Blog](/blog/toco-tu-boca-julio-cortazar/) | New post: "Toco tu boca, Julio Cortázar", chapter 7 of Rayuela, the whole chapter in Spanish with the video of my recitation of it on my YouTube channel |
