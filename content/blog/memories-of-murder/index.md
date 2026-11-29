@@ -21,7 +21,7 @@ showPagination: false
 {{< youtube id="FZHLUEFMgUA" loading="lazy" >}}
 
 {{< alert "circle-info" >}}
-This post is also a video, **narrated by me** in Spanish on my [YouTube channel](https://www.youtube.com/@MiAmigoMelquiades), *Un lugar lejos del ruido*.
+This post is also a video, **narrated by me** in Spanish on my [YouTube channel](https://www.youtube.com/@UnLugarLejosDelRuido), *Un lugar lejos del ruido*.
 {{< /alert >}}
 
 It is one of those films capable of marking **a before and after** for those who experience it. It has everything: moments of dark humor, touches of humanity, but always with **a shadow of fatality looming**. Sometimes, it seems to allow us to let our guard down, **giving us small respites**, only to hit us when we least expect it, and it is in those moments that **it plants itself deep within our consciousness**.

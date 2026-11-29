@@ -4,7 +4,7 @@ description: "Un lugar lejos del ruido, the YouTube channel of Daniel Felipe Mon
 summary: "My YouTube channel is now called Un lugar lejos del ruido: a place to stop for a moment and contemplate the world around us. It was born as Mi Amigo Melquiades, and that name is still its handle and its soul."
 date: 2024-10-09
 weight: 45
-lastmod: 2026-11-21
+lastmod: 2026-11-29
 featureAlt: "Caesar's window drawn over one of my paintings: a small black cat in the yellow heart of an acrylic explosion"
 coverAlt: "Caesar's window drawn over one of my paintings: a small black cat in the yellow heart of an acrylic explosion"
 coverCaption: "Caesar's window over [Felis Ignis](/blog/felis-ignis/), my own painting: the new face of the channel."
@@ -14,10 +14,10 @@ butterflies: true
 ---
 My YouTube channel is now called ***Un lugar lejos del ruido***. We live surrounded by stimuli that never stop, and all that noise leaves little room to think, or to look. I wanted the channel to be the opposite: a place to stop for a moment and contemplate the world around us, through science, poems, thoughts, memes and things made by hand, in Spanish or in English.
 
-It was born as ***Mi Amigo Melquiades***, and that name has not gone anywhere: it is still the channel's handle and still its soul. The place is the channel; Melquiades is the friend who welcomes you there. Want to see it? Visit [the channel](https://www.youtube.com/@MiAmigoMelquiades/featured).
+It was born as ***Mi Amigo Melquiades***, and that name has not gone anywhere: it is still the channel's soul. The place is the channel; Melquiades is the friend who welcomes you there. Want to see it? Visit [the channel](https://www.youtube.com/@UnLugarLejosDelRuido/featured).
 
 {{< alert "youtube" >}}
-Don't forget to [subscribe](https://www.youtube.com/@MiAmigoMelquiades) on YouTube.
+Don't forget to [subscribe](https://www.youtube.com/@UnLugarLejosDelRuido) on YouTube.
 {{< /alert >}}
 
 If **you're curious** about where the name ***Mi Amigo Melquiades*** comes from and what inspired me to start **making videos**, I invite you to read the words I wrote for the description of [my first video](https://www.youtube.com/watch?v=zdzPV_x57_o&t) and what motivated me to **make it happen**.

@@ -16,7 +16,7 @@ tags: ["amemonos", "manuel-m-flores"]
 {{< youtube id="bCgo-nUY2ec" loading="lazy" >}}
 
 {{< alert "circle-info" >}}
-This is **my favorite poem**. I once had the same idea it has, writing to the love of my life before meeting her, and finding that the idea was not only mine was a happy surprise. It was **recited by me** on my [YouTube channel](https://www.youtube.com/@MiAmigoMelquiades), *Un lugar lejos del ruido*.
+This is **my favorite poem**. I once had the same idea it has, writing to the love of my life before meeting her, and finding that the idea was not only mine was a happy surprise. It was **recited by me** on my [YouTube channel](https://www.youtube.com/@UnLugarLejosDelRuido), *Un lugar lejos del ruido*.
 {{< /alert >}}
 
 Buscaba mi alma con afán tu alma,  

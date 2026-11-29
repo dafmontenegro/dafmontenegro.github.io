@@ -16,7 +16,7 @@ tags: ["toco-tu-boca", "julio-cortazar", "rayuela"]
 {{< youtube id="uYMUMn5LmPY" loading="lazy" >}}
 
 {{< alert "circle-info" >}}
-The whole chapter was **recited by me** on my [YouTube channel](https://www.youtube.com/@MiAmigoMelquiades), *Un lugar lejos del ruido*.
+The whole chapter was **recited by me** on my [YouTube channel](https://www.youtube.com/@UnLugarLejosDelRuido), *Un lugar lejos del ruido*.
 {{< /alert >}}
 
 > Toco tu boca, con un dedo toco el borde de tu boca, voy dibujándola como si saliera de mi mano, como si por primera vez tu boca se entreabriera, y me basta cerrar los ojos para deshacerlo todo y recomenzar, hago nacer cada vez la boca que deseo, la boca que mi mano elige y te dibuja en la cara, una boca elegida entre todas, con soberana libertad, elegida por mí para dibujarla con mi mano en tu cara, y que por un azar que no busco comprender coincide exactamente con tu boca que sonríe por debajo de la que mi mano te dibuja.

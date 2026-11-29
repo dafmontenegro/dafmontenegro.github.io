@@ -33,7 +33,7 @@ que aún siente, en tierra firme, la ondulación del mar.
 {{< youtube id="_OLNIdqgONA" loading="lazy" >}}
 
 {{< alert "circle-info" >}}
-This poem is one of my favorites, so it was **declaimed by me** on my [YouTube channel](https://www.youtube.com/@MiAmigoMelquiades).
+This poem is one of my favorites, so it was **declaimed by me** on my [YouTube channel](https://www.youtube.com/@UnLugarLejosDelRuido).
 {{< /alert >}}
 
 ![Homer, W. (1885). Lost on the Grand Banks.](img/homer-lost-on-the-grand-banks.jpg "Homer, W. (1885). Lost on the Grand Banks.")

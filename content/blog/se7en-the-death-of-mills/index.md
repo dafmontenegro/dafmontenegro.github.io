@@ -17,7 +17,7 @@ Every time I watch a movie, I’m passionate about feeling it and understanding 
 {{< youtube id="8uaxA_hPdxA" loading="lazy" >}}
 
 {{< alert "circle-info" >}}
-This post is also a video, **narrated by me** in Spanish on my [YouTube channel](https://www.youtube.com/@MiAmigoMelquiades), *Un lugar lejos del ruido*.
+This post is also a video, **narrated by me** in Spanish on my [YouTube channel](https://www.youtube.com/@UnLugarLejosDelRuido), *Un lugar lejos del ruido*.
 {{< /alert >}}
 
 ## The Key Moment
