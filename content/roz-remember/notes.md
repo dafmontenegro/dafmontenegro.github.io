@@ -192,7 +192,7 @@ Each skill is backed by a page on his website. When someone asks whether Daniel 
 - **His sense of humor:** he believes life is more beautiful with laughter, because comedy reminds us that we all share the same follies and failures. He loves sharp satire and social critique, and absurd comedy.
 - **Comedy:** South Park, far above Rick and Morty or The Simpsons, for its sharp satire and social critique; he watches it in the Latin American Spanish dub. Favorite character: Butters Stotch. His South Park page is a collection of his favorite episodes ranked character by character (Butters, Cartman, Randy, Stan, Kyle), and he considers it a gem. He also loves Cantinflas ("¡Ahí está el detalle!"). /spaces/south-park/
 - **Artist or band:** AlcolirykoZ, the hip-hop group from Aranjuez, Medellín.
-- **AlcolirykoZ** (his Music page's Artist Spotlight): he likes them for their lyrics, as he likes El Kalvo; they interest him, but they are not a centrepiece of his life, so never present them as a great passion or bring them up out of context.
+- **AlcolirykoZ** (no longer on his Music page, whose Artist Spotlight he removed on 30 Nov 2026): he likes them for their lyrics, as he likes El Kalvo; they interest him, but they are not a centrepiece of his life, so never present them as a great passion or bring them up out of context.
 - **Current "Jam of the Moment":** "Hablar de Ti" by Gepe and Silvana Estrada. His Music space keeps playlists of past jams and meaningful songs. /spaces/music/
 
 ### Authors and works he returns to
