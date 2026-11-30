@@ -5,10 +5,10 @@ summary: "\"It's not a low art, you know. I want you to know that. What I do mea
 date: 2024-10-12
 weight: 20
 lastmod: 2026-11-29
-featureAlt: "Manny from Babylon"
-coverAlt: "Manny from Babylon"
-coverCaption: "Manny from Babylon"
-thumbnailAlt: "Manny from Babylon"
+featureAlt: "Muybridge, E. (1878). The Horse in Motion."
+coverAlt: "Muybridge, E. (1878). The Horse in Motion."
+coverCaption: "Muybridge, E. (1878). The Horse in Motion."
+thumbnailAlt: "Muybridge, E. (1878). The Horse in Motion."
 categories: ["cinema"]
 tags: ["babylon", "chainsaw-man", "memories-of-murder", "planet-of-the-apes", "everything-everywhere-all-at-once", "lego-batman", "the-devil-all-the-time", "green-book", "top-gun-maverick", "dolemite-is-my-name", "spy-x-family", "puss-in-boots", "la-la-land", "a-knight-of-the-seven-kingdoms", "arcane", "the-founder", "se7en", "macario", "the-green-knight", "i-robot"]
 ---

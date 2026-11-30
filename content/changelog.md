@@ -14,6 +14,8 @@ A timeline of updates outlining new features, content, and enhancements made to 
 
 | Date       | Area                            | Info |
 | ---------- | ------------------------------- | ---- |
+| 2026-11-30 | [Spaces](/spaces/) | New covers for four Spaces, each a work in the public domain: Caravaggio's Saint Jerome writing for Bible, Muybridge's galloping horse, photographed frame by frame before cinema existed, for Cinema, Doré's Satan from Milton's Paradise Lost, the fallen angel, for Literature and Degas's orchestra at the Opera for Music |
+| 2026-11-30 | [Music](/spaces/music/) | The Artist Spotlight section leaves the Music space |
 | 2026-11-29 | [Mi Amigo Melquiades](/spaces/mi-amigo-melquiades/) | The channel's address on YouTube now carries its name: @UnLugarLejosDelRuido. Every link to the channel on the site points there |
 | 2026-11-29 | [Projects](/projects/prisoners-dilemma-cellular-automata/) | Two corrections in the cellular automata project: Tit For Tat is rule 170, as in the code (the text said 70), and the anti-automata does not do badly in every test: it starts near the top and falls as the rules it feeds on are eliminated |
 | 2026-11-29 | [Cinema](/spaces/cinema/) | Three films join the list: Macario (1960), beside my favorite masterpiece, The Green Knight (2021), among the adventure epics, and I, Robot (2004), among the sci-fi epics |

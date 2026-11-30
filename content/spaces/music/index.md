@@ -4,13 +4,12 @@ description: "These are the soundtracks of my life, carefully selected for appro
 summary: "These are the soundtracks of my life, carefully selected for appropriate character development and growth in each arc."
 date: 2024-10-21
 weight: 40
-lastmod: 2026-11-08
-featureAlt: "La La Land"
-coverAlt: "La La Land"
-coverCaption: "La La Land"
-thumbnailAlt: "La La Land"
+lastmod: 2026-11-30
+featureAlt: "Degas, E. (c. 1870). The Orchestra at the Opera."
+coverAlt: "Degas, E. (c. 1870). The Orchestra at the Opera."
+coverCaption: "Degas, E. (c. 1870). The Orchestra at the Opera."
+thumbnailAlt: "Degas, E. (c. 1870). The Orchestra at the Opera."
 categories: ["music"]
-tags: ["alcolirykoz"]
 radio: true
 ---
 {{< lead >}}
@@ -43,23 +42,6 @@ Explore past tracks that were once my Jam of the Moment. A look back at my evolv
 A collection of songs that are meaningful to me or hold personal significance, reflecting moments and experiences that resonate with me.
 
 {{< spotify type="playlist" id="018WsGTpLS5KHq4tv430Tm" height="compact" >}}
-
----
-
-## Artist Spotlight
-In this section, I highlight my favorite artist or band. Discover what makes their music special to me.
-
-{{< spotify type="playlist" id="05wGaxovPH0zayVXgq8cWg" height="compact" >}}
-
-### AlcolirykoZ
-
-!["AlcolirykoZ de la A a la Z"](img/AlcolirykoZ.jpg "AlcolirykoZ de la A a la Z")
-
-> En 1999 en el barrio Aranjuez, Medellín, Colombia, inició lo que hoy conocemos como Alcolirykoz, y fue en el 2005 cuando se configuró la alineación que hasta hoy conserva la banda. "Gambeta", "Kaztro" y "Fazeta" lograron hacer todo con nada.
-> 
-> — <cite>AlcolirykoZ[^2]</cite>
-
-[^2]: [AlcolirykoZ youtube channel](https://www.youtube.com/channel/UCMYPtnaZAFHETOknwvqw2qQ)
 
 ---
 

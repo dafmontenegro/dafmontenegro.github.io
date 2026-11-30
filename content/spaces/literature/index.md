@@ -7,10 +7,10 @@ summary: "A journal of the lines that stay with me: Goethe and Borges, Rulfo and
 date: 2026-10-04
 weight: 30
 lastmod: 2026-10-04
-featureAlt: "Don Quixote on horseback and Sancho Panza with his donkey, facing a line of windmills at sunrise"
-coverAlt: "Don Quixote on horseback and Sancho Panza with his donkey, facing a line of windmills at sunrise"
-coverCaption: "Don Quixote and Sancho before the windmills."
-thumbnailAlt: "Don Quixote on horseback and Sancho Panza with his donkey, facing a line of windmills at sunrise"
+featureAlt: "Doré, G. (1866). Satan, for Milton's Paradise Lost."
+coverAlt: "Doré, G. (1866). Satan, for Milton's Paradise Lost."
+coverCaption: "Doré, G. (1866). Satan, for Milton's Paradise Lost."
+thumbnailAlt: "Doré, G. (1866). Satan, for Milton's Paradise Lost."
 categories: ["literature"]
 tags: ["goethe", "borges", "rulfo", "buesa", "yann-martel", "dumas", "shakespeare", "camus", "voltaire", "takehiko-inoue"]
 literature: true

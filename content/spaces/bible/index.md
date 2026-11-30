@@ -5,10 +5,10 @@ summary: "I enjoy reading the Bible and exploring different translations to deep
 date: 2025-03-12
 weight: 10
 lastmod: 2026-10-02
-featureAlt: "Saint Benedict Medal"
-coverAlt: "Saint Benedict Medal"
-coverCaption: "Saint Benedict Medal"
-thumbnailAlt: "Saint Benedict Medal"
+featureAlt: "Caravaggio (1605–1606). Saint Jerome Writing."
+coverAlt: "Caravaggio (1605–1606). Saint Jerome Writing."
+coverCaption: "Caravaggio (1605–1606). Saint Jerome Writing."
+thumbnailAlt: "Caravaggio (1605–1606). Saint Jerome Writing."
 categories: ["religion"]
 tags: ["bible", "catholic", "verses"]
 ---
