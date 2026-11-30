@@ -143,7 +143,7 @@ scripts/literature/
 ```
 
 ```sh
-python3 scripts/literature/build.py --archive ~/Documents/tweets_dafmontenegro
+python3 scripts/literature/build.py --archive "~/Documents/Personal Projects/Personal Website/Tweet Archive (@dafmontenegro)"
 ```
 
 An artwork named in `curation.json` without a `source` is one that never travelled through a post — a film still, say — and is expected to be committed to the page bundle already; the build stops if it is missing. A piece can carry a pair of plates (`image2`/`alt2`), shown side by side where there is room.

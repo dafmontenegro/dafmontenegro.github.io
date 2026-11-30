@@ -9,7 +9,7 @@ quotes into that page bundle.
 It exists so the page can be rebuilt rather than hand-edited: if more posts are ever
 recovered, add them to the archive, list them in curation.json and run this again.
 
-    python3 scripts/literature/build.py --archive ~/Documents/tweets_dafmontenegro
+    python3 scripts/literature/build.py --archive "~/Documents/Personal Projects/Personal Website/Tweet Archive (@dafmontenegro)"
 
 What the script decides on its own, and what it is told:
 
