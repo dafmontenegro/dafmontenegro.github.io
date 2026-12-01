@@ -14,6 +14,7 @@ A timeline of updates outlining new features, content, and enhancements made to 
 
 | Date       | Area                            | Info |
 | ---------- | ------------------------------- | ---- |
+| 2026-12-01 | [Mi Amigo Melquiades](/spaces/mi-amigo-melquiades/) | The channel's trailer, "Detente un momento", is now on its page: two minutes in Spanish on what the channel is, from the noise we live in to the window where it stops |
 | 2026-11-30 | [Spaces](/spaces/) | New covers for four Spaces, each a work in the public domain: Caravaggio's Saint Jerome writing for Bible, Muybridge's galloping horse, photographed frame by frame before cinema existed, for Cinema, Doré's Satan from Milton's Paradise Lost, the fallen angel, for Literature and Degas's orchestra at the Opera for Music |
 | 2026-11-30 | [Music](/spaces/music/) | The Artist Spotlight section leaves the Music space |
 | 2026-11-29 | [Mi Amigo Melquiades](/spaces/mi-amigo-melquiades/) | The channel's address on YouTube now carries its name: @UnLugarLejosDelRuido. Every link to the channel on the site points there |
