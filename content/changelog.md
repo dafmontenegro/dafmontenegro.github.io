@@ -14,6 +14,13 @@ A timeline of updates outlining new features, content, and enhancements made to 
 
 | Date       | Area                            | Info |
 | ---------- | ------------------------------- | ---- |
+| 2026-12-11 | [Blog](/blog/everything-everywhere-all-at-once-the-other-way-to-fight/) | New post: "Everything Everywhere All at Once: The Other Way to Fight", the essay of my video on the film, in six acts, with the video narrated in Spanish on my YouTube channel |
+| 2026-12-11 | [Blog](/blog/) | Six recitations from my YouTube channel get their own post, each with its video and a painting in the public domain: Te quiero and Corazón coraza by Mario Benedetti, Canción contigo by José Ángel Buesa, Apegado a mí by Gabriela Mistral, Juan Rulfo's letter Querida Chachinita and Soneto de la dulce queja by Federico García Lorca |
+| 2026-12-11 | [Un lugar lejos del ruido](/spaces/mi-amigo-melquiades/) | The channel's page lists everything on the channel: the film essays and scenes, the recited poems, the prayers, Kuantan and the Shorts, each linked to its post when it has one |
+| 2026-12-11 | [Cinema](/spaces/cinema/) | Puss in Boots, Planet of the Apes, Joker, Shutter Island and Eternal Sunshine of the Spotless Mind now link their videos on my YouTube channel |
+| 2026-12-11 | [Cinema](/spaces/cinema/) | Everything Everywhere All at Once now links its post and its video, next to the scene they are built on |
+| 2026-12-11 | [Blog](/blog/nine-prayers-for-when-everything-is-noise/) | New post: "Nine Prayers for When Everything Is Noise", the nine prayers of the video I prayed on my YouTube channel over stained glass made in 3D, each one written out in Spanish |
+| 2026-12-11 | [Blog](/blog/en-paz-amado-nervo/) | New post: "En paz, Amado Nervo", the whole poem in Spanish with the video of my recitation of it on my YouTube channel |
 | 2026-12-01 | [Mi Amigo Melquiades](/spaces/mi-amigo-melquiades/) | The channel's trailer, "Detente un momento", is now on its page: two minutes in Spanish on what the channel is, from the noise we live in to the window where it stops |
 | 2026-11-30 | [Spaces](/spaces/) | New covers for four Spaces, each a work in the public domain: Caravaggio's Saint Jerome writing for Bible, Muybridge's galloping horse, photographed frame by frame before cinema existed, for Cinema, Doré's Satan from Milton's Paradise Lost, the fallen angel, for Literature and Degas's orchestra at the Opera for Music |
 | 2026-11-30 | [Music](/spaces/music/) | The Artist Spotlight section leaves the Music space |

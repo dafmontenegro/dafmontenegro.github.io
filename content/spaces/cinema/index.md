@@ -41,10 +41,10 @@ This movie has a special review on my blog, which you can find at [/blog/memorie
 {{< /alert >}}
 
 ### Honorable Mentions:
-- **Puss in Boots: The Last Wish (2022).** This movie touched my heart in an indescribable way, it made me love and fight even more for my only life.
-- **Planet of the Apes (2011 - 2017): Rise, Dawn, and War**
+- **Puss in Boots: The Last Wish (2022).** This movie touched my heart in an indescribable way, it made me love and fight even more for my only life. Two of its characters have a video on my YouTube channel: [the Wolf](https://youtu.be/9Uppd-gWHpU) and [Jiminy Cricket](https://youtu.be/axyLvbwADqU).
+- **Planet of the Apes (2011 - 2017): Rise, Dawn, and War.** Caesar has his own video on my YouTube channel: [APES TOGETHER STRONG](https://youtu.be/DgUkg3K1TZE).
 - **The Last Duel (2021):**  I am fascinated by the way the three stories are told and how they intertwine in the end.
-- **Joker (2019):** only the first one, Folie à Deux **is trashy**.
+- **Joker (2019):** only the first one, Folie à Deux **is trashy**. It was [the first video](https://youtu.be/zdzPV_x57_o) on my YouTube channel.
 - **Macario (1960).** A hungry man, one turkey and three guests: the Devil, God and Death. Its cave of candles is one of the most beautiful scenes I have ever seen.
 
 ---
@@ -92,6 +92,10 @@ This movie has a special review on my blog, which you can find at [/blog/memorie
 > CEO Waymond: I know you see yourself as a fighter. Well, I see myself as one too. This is how I fight.
 > 
 > — <cite>Everything Everywhere All at Once.[^3]</cite>
+
+{{< alert "circle-info" >}}
+This scene is the heart of a post on my blog, [Everything Everywhere All at Once: The Other Way to Fight](/blog/everything-everywhere-all-at-once-the-other-way-to-fight/). It is also a video, narrated by me in Spanish on my YouTube channel: [Todo en todas partes al mismo tiempo: la otra forma de pelear](https://youtu.be/QiQiFe_VAbI).
+{{< /alert >}}
 
 [^3]: [Everything Everywhere All at Once (2022)](https://www.imdb.com/title/tt6710474/quotes/) - Quotes - IMDb. (s. f.). IMDb.
 
@@ -146,8 +150,8 @@ This movie has a special review on my blog, which you can find at [/blog/memorie
 - **The Prestige (2006)**
 - **Nightmare Alley (2021)**
 - **Dogman (2023)**
-- **Shutter Island (2010)**
-- **Eternal Sunshine of the Spotless Mind (2004)**
+- **Shutter Island (2010).** I wrote about it in [A House in the Middle of Nowhere](/blog/a-house-in-the-middle-of-nowhere/), with its video from my YouTube channel.
+- **Eternal Sunshine of the Spotless Mind (2004).** It has a video on my YouTube channel: [El Ánima de Eterno Resplandor de una Mente sin Recuerdos](https://youtu.be/SMkNUe9sSj8).
 
 ---
 

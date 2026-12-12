@@ -4,7 +4,7 @@ description: "Un lugar lejos del ruido, the YouTube channel of Daniel Felipe Mon
 summary: "My YouTube channel is now called Un lugar lejos del ruido: a place to stop for a moment and contemplate the world around us. It was born as Mi Amigo Melquiades, and that name is still its handle and its soul."
 date: 2024-10-09
 weight: 45
-lastmod: 2026-12-01
+lastmod: 2026-12-11
 featureAlt: "Caesar's window drawn over one of my paintings: a small black cat in the yellow heart of an acrylic explosion"
 coverAlt: "Caesar's window drawn over one of my paintings: a small black cat in the yellow heart of an acrylic explosion"
 coverCaption: "Caesar's window over [Felis Ignis](/blog/felis-ignis/), my own painting: the new face of the channel."
@@ -39,5 +39,60 @@ And this is a **special phrase** for me that represents **the essence** of the c
 > Las cosas, tienen vida propia... todo es cuestión de despertarles el ánima.
 > 
 > — <cite>Cien años de soledad</cite>
+
+## Everything on the channel
+
+Every video on the channel, in Spanish unless it says otherwise. When a video has its own page on this site, the title takes you there; the video is always inside.
+
+### Films, watched slowly
+
+Narrated essays on films, made from my own posts, with my voice, my script and original music:
+
+- [Todo en todas partes al mismo tiempo: la otra forma de pelear](/blog/everything-everywhere-all-at-once-the-other-way-to-fight/) (2026)
+- [Memories of Murder: la película que miró a su asesino](/blog/memories-of-murder/) (2026)
+- [Se7en: el pecado que John Doe dejó abierto](/blog/se7en-the-death-of-mills/) (2026)
+
+And the scenes that stay with me, one character or one idea each:
+
+- [Zima Blue: la búsqueda del yo](/blog/zima-blue/)
+- [Wait and Hope! · The Count of Monte Cristo](/blog/le-comte-de-monte-cristo-attendre-et-esperer/)
+- [The Soul of Shutter Island](/blog/a-house-in-the-middle-of-nowhere/)
+- [APES TOGETHER STRONG · Caesar](https://youtu.be/DgUkg3K1TZE)
+- [El Ánima de Calypso y Davy Jones](https://youtu.be/HPFnLXkwkIg)
+- [El Ánima de Eterno Resplandor de una Mente sin Recuerdos](https://youtu.be/SMkNUe9sSj8)
+- [Pepe Grillo · El Gato con Botas: el último deseo](https://youtu.be/axyLvbwADqU)
+- [El Lobo · El Gato con Botas: el último deseo](https://youtu.be/9Uppd-gWHpU)
+- [Joker: el poder de vencer un mal día](https://youtu.be/zdzPV_x57_o), the first video of all
+
+### Poems and letters, recited
+
+- [En paz, Amado Nervo](/blog/en-paz-amado-nervo/)
+- [Toco tu boca, Julio Cortázar](/blog/toco-tu-boca-julio-cortazar/)
+- [Amémonos, Manuel M. Flores](/blog/amemonos-manuel-m-flores/)
+- [Te quiero, Mario Benedetti](/blog/te-quiero-mario-benedetti/)
+- [Canción contigo, José Ángel Buesa](/blog/cancion-contigo-jose-angel-buesa/)
+- [Apegado a mí, Gabriela Mistral](/blog/apegado-a-mi-gabriela-mistral/)
+- [Corazón coraza, Mario Benedetti](/blog/corazon-coraza-mario-benedetti/)
+- [Querida Chachinita, Juan Rulfo](/blog/querida-chachinita-juan-rulfo/)
+- [Soneto de la dulce queja, Federico García Lorca](/blog/soneto-de-la-dulce-queja-federico-garcia-lorca/)
+- [Poema del olvido, José Ángel Buesa](/blog/poem-of-oblivion-jose-angel-buesa/)
+
+### Prayers
+
+- [Nueve oraciones para cuando todo hace ruido](/blog/nine-prayers-for-when-everything-is-noise/): nine prayers, prayed slowly over stained glass made in 3D.
+
+### Kuantan
+
+- [Kuantan, the films](/blog/kuantan-the-films/): marbled paper that never dries, and music written from it, in a film of 21 minutes and another of 3 hours. In English.
+
+### Shorts
+
+A minute or less each.
+
+- **Prayers and the Bible:** [Nada te turbe](https://youtube.com/shorts/RO5dr4kDRiI), [Oración de San Francisco](https://youtube.com/shorts/fxP4R_ogLlQ), [Serena mi espíritu](https://youtube.com/shorts/4XFD7MFpiwM), [Invocación al Espíritu Santo](https://youtube.com/shorts/h8dGmdwejOA), [Ven, Espíritu Santo](https://youtube.com/shorts/YDHUIp_51Ic), [Alma de Cristo](https://youtube.com/shorts/TOa1mq-0pRE), [Oración de la serenidad](https://youtube.com/shorts/ZFhPAuergeg), [Tarde te amé, San Agustín](https://youtube.com/shorts/DizmiNfZV9g), [El Señor es mi pastor, Salmo 23](https://youtube.com/shorts/_lnmitdn17c), [Que vivan en el amor, 2 Juan 1:6](https://youtube.com/shorts/PB4nShCOL8A), [Lucas 15:7](https://youtube.com/shorts/biJwsDmvUQ0) ([in English](https://youtube.com/shorts/Zj_6v1EiFV0)), [Lucas 17:3-4](https://youtube.com/shorts/3SgIwgUaDwE) ([in English](https://youtube.com/shorts/QJZZ6RXYs2Q)) and [El camino al cielo](https://youtube.com/shorts/fD8QPv70CAI) ([in English](https://youtube.com/shorts/YAPEyFTWpVs)).
+- **Literature in a minute:** [Fausto: demasiado joven para estar sin deseos](https://youtube.com/shorts/aptRv6zg13Y), [Fausto: por donde se colaron, por allí han de salir](https://youtube.com/shorts/9MFcYGPgtik), [Las tres partes de la Divina comedia terminan igual](https://youtube.com/shorts/3Dx0ronoxQk), [Polvo enamorado, Quevedo](https://youtube.com/shorts/qfahGPmtkww), [¡Así no te querrán!, Bécquer](https://youtube.com/shorts/MT0Calw_h8M), [Ese sueño que eres tú todavía dura, Juan Rulfo](https://youtube.com/shorts/KoLifiGbdHM), [Fragmento de Pedro Páramo](https://youtube.com/shorts/Jo6wriFBuos), [Toco tu boca, Cortázar](https://youtube.com/shorts/3oqk32XQo5M), [Amémonos, Manuel M. Flores](https://youtube.com/shorts/5amM9oeh5Hg), [Poema del olvido, Buesa](https://youtube.com/shorts/oVn8NqDosa8), [Dondequiera que ella estaba, allí era el Edén](https://youtube.com/shorts/cFIHTWjt9dA), [Tiempo del hombre, Atahualpa Yupanqui](https://youtube.com/shorts/YmX4qHbtBZE), [Una sonrisa joven](https://youtube.com/shorts/EdQlS7EEQF8), [Confía en el tiempo](https://youtube.com/shorts/sjMeD-6rR-g), [Aún vivo en esa casa](https://youtube.com/shorts/G-DVHF7y_yo) and [Las cosas tienen vida propia](https://youtube.com/shorts/kKc2M-jxpDM).
+- **Films:** [Para ti, que tuviste un mal día · Joker](https://youtube.com/shorts/GgOnzzqlTdc), [La misma canción · Memories of Murder](https://youtube.com/shorts/JttPJnjm9pc), [Estrella brillante · El Gato con Botas](https://youtube.com/shorts/Un-GPsdPYl8), [SING: tocando fondo](https://youtube.com/shorts/zCBqYDaMFh0) ([in English](https://youtube.com/shorts/DvYJ5PI6ukM)), [Carl y Ellie · Up](https://youtube.com/shorts/w3REYSs-LDo), [Flint Loco · Lluvia de hamburguesas](https://youtube.com/shorts/zph6FwaspQw) and [Un genio incomprendido · Calvin and Hobbes](https://youtube.com/shorts/XHPtoNgdXlg).
+- **Kuantan,** in English: [Nobody composed this music: the colors did](https://youtube.com/shorts/cSYcNsV5FdI), [One paper, 22 palettes](https://youtube.com/shorts/Q6O6hvihFDs) and [Gojo, Sukuna and Nanami as marbled paper](https://youtube.com/shorts/eLVLU5jT8JE).
+- **And a few more:** [¿Tú pintaste esto?](https://youtube.com/shorts/NA9Sf1GfUwQ), the story of [Felis Ignis](/blog/felis-ignis/), and [¿Qué te hace sentir orgulloso en este momento de tu vida?](https://youtube.com/shorts/4Ot6mSFGPpM).
 
 {{< butterflies label="Suéltalas" >}}
