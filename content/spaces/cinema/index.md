@@ -232,7 +232,7 @@ This scene is the heart of a post on my blog, [Everything Everywhere All at Once
 ### Honorable Mentions:
 - **Cantinflas (2014)**
 - **Bad Boys: Ride or Die (2024)**
-- **Ted (2012 - 2024).** The whole trilogy, in the Latin American Spanish dub: Ted (2012), Ted 2 (2015) and the series Ted (2024)
+- **Ted (2012 - 2015)**
 - **The Dictator (2012)**
 - **Get Hard (2015)**
 
