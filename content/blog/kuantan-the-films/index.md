@@ -11,7 +11,7 @@ thumbnailAlt: "Kuantan, the films: the eleven designs side by side"
 categories: ["art", "software"]
 tags: ["kuantan", "generative-art", "marbling", "music", "audio-synthesis", "color", "youtube"]
 ---
-[**Kuantan**](/projects/kuantan/) is marbled paper that never dries: eleven designs and twenty-two palettes, drawn live in the browser, flowing slowly and never repeating. I made it to rest my eyes. Then I wanted to be able to leave it on anywhere, with sound, so it became a film on [Un lugar lejos del ruido](/spaces/mi-amigo-melquiades/). And then a second one.
+[**Kuantan**](/projects/kuantan/) is marbled paper that never dries: eleven designs and twenty-two palettes, drawn live in the browser, flowing slowly and never repeating. I made it to rest my eyes. Then I wanted to be able to leave it on anywhere, with sound, so it became a film on [Un lugar lejos del ruido](/spaces/un-lugar-lejos-del-ruido/). And then a second one.
 
 This post is about why there are two, how each is put together, and how their music is written from the paper itself. I am writing it down so that none of it gets lost.
 

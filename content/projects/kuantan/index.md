@@ -102,7 +102,7 @@ All Nanami Kento wanted was peace: to go to Kuantan, in Malaysia, rest by the se
 
 {{< youtube id="26jQ1KdWo8M" loading="lazy" >}}
 
-Kuantan is also a film of 21 minutes, 12 seconds and 9 frames, on [Un lugar lejos del ruido](/spaces/mi-amigo-melquiades/). Seven designs, three palettes each, a minute per palette: twenty-one scenes, in the order of the craft, from ink dropped on water to the bath stirred freely. Then the last bath fades for twelve seconds, and nine frames of black. At its exact center, scene eleven, is the sea in Nanami's colors.
+Kuantan is also a film of 21 minutes, 12 seconds and 9 frames, on [Un lugar lejos del ruido](/spaces/un-lugar-lejos-del-ruido/). Seven designs, three palettes each, a minute per palette: twenty-one scenes, in the order of the craft, from ink dropped on water to the bath stirred freely. Then the last bath fades for twelve seconds, and nine frames of black. At its exact center, scene eleven, is the sea in Nanami's colors.
 
 Its music comes from the same paper, with no recordings and no samples: a program reads the scenes and their palettes, and writes the sound.
 
