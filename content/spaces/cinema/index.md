@@ -167,6 +167,8 @@ This scene is the heart of a post on my blog, [Everything Everywhere All at Once
 >
 > — <cite>Silver Linings Playbook[^6]</cite>
 
+This advice is one of the turns of a post on my blog, [Silver Linings Playbook: The Letter You Needed](/blog/silver-linings-playbook-the-letter-you-needed/), and of its video, narrated by me in Spanish on my YouTube channel.
+
 [^6]: [Silver Linings Playbook (2012)](https://www.imdb.com/title/tt1045658/quotes/) - Quotes - IMDb. (s. f.). IMDb.
 
 - **The Glass Castle (2017)**
