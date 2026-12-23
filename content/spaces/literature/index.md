@@ -331,6 +331,21 @@ You will always be with me, in my heart."
 To love that well which thou must leave ere long."
 {{< /quote >}}
 
+{{< quote
+  cite="Macbeth, act 4, scene 3, William Shakespeare"
+  date="2026-12-23" >}}
+"Receive what cheer you may;
+The night is long that never finds the day."
+{{< /quote >}}
+
+{{< quote
+  cite="Macbeth, act 2, scene 2, William Shakespeare"
+  note="Lady Macbeth, coming back from the king's room. Javier Marías took the title of *Corazón tan blanco* from this line."
+  date="2026-12-23" >}}
+"My hands are of your colour; but I shame
+To wear a heart so white."
+{{< /quote >}}
+
 ---
 
 ## Mark Twain
