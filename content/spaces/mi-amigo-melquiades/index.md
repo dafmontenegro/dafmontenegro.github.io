@@ -1,10 +1,10 @@
 ---
 title: "Un lugar lejos del ruido"
 description: "Un lugar lejos del ruido, the YouTube channel of Daniel Felipe Montenegro: a place to stop and contemplate, born as Mi Amigo Melquiades."
-summary: "My YouTube channel is now called Un lugar lejos del ruido: a place to stop for a moment and contemplate the world around us. It was born as Mi Amigo Melquiades, and that name is still its handle and its soul."
+summary: "My YouTube channel is now called Un lugar lejos del ruido: a place to stop for a moment and contemplate the world around us. It was born as Mi Amigo Melquiades, and that name is still its soul."
 date: 2024-10-09
 weight: 45
-lastmod: 2026-12-11
+lastmod: 2026-12-23
 featureAlt: "Caesar's window drawn over one of my paintings: a small black cat in the yellow heart of an acrylic explosion"
 coverAlt: "Caesar's window drawn over one of my paintings: a small black cat in the yellow heart of an acrylic explosion"
 coverCaption: "Caesar's window over [Felis Ignis](/blog/felis-ignis/), my own painting: the new face of the channel."
@@ -48,6 +48,7 @@ Every video on the channel, in Spanish unless it says otherwise. When a video ha
 
 Narrated essays on films, made from my own posts, with my voice, my script and original music:
 
+- [El lado bueno de las cosas (Los juegos del destino): la carta que necesitabas](https://youtu.be/HdeFXwaGm1A) (2026)
 - [Todo en todas partes al mismo tiempo: la otra forma de pelear](/blog/everything-everywhere-all-at-once-the-other-way-to-fight/) (2026)
 - [Memories of Murder: la película que miró a su asesino](/blog/memories-of-murder/) (2026)
 - [Se7en: el pecado que John Doe dejó abierto](/blog/se7en-the-death-of-mills/) (2026)
@@ -80,6 +81,7 @@ And the scenes that stay with me, one character or one idea each:
 ### Prayers
 
 - [Nueve oraciones para cuando todo hace ruido](/blog/nine-prayers-for-when-everything-is-noise/): nine prayers, prayed slowly over stained glass made in 3D.
+- [Novena de Aguinaldos](https://www.youtube.com/playlist?list=PLKrCM6_xVFao): the Christmas novena prayed in Colombia from December 16 to 24, one video a day, over paintings in the public domain.
 
 ### Kuantan
 
