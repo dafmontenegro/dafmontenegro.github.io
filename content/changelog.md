@@ -14,18 +14,22 @@ A timeline of updates outlining new features, content, and enhancements made to 
 
 | Date       | Area                            | Info |
 | ---------- | ------------------------------- | ---- |
-| 2026-12-23 | [Un lugar lejos del ruido](/spaces/mi-amigo-melquiades/) | Two new arrivals on the channel's page: the Christmas novena, one day at a time from December 16 to 24, and the essay on Silver Linings Playbook |
+| 2026-12-23 | [Un lugar lejos del ruido](/spaces/un-lugar-lejos-del-ruido/) | The channel's page has its own name in its address too; the old one, from when it was called Mi Amigo Melquiades, still takes you there |
+| 2026-12-23 | [Blog](/blog/silver-linings-playbook-the-letter-you-needed/) | New post: "Silver Linings Playbook: The Letter You Needed", the essay of my video on the film: two letters, and the poem behind the word Pat tapes to his wall |
+| 2026-12-23 | [Un lugar lejos del ruido](/spaces/un-lugar-lejos-del-ruido/) | The channel's page catches up with December: the Christmas novena, the essay on Silver Linings Playbook and more than thirty new Shorts |
+| 2026-12-23 | [Literature](/spaces/literature/#william-shakespeare) | Two lines from Macbeth join Shakespeare: the night that never finds the day, and the heart so white |
+| 2026-12-23 | [About](/about/#my-professional-journey) | What my days at work look like now, and the Azure certifications I am preparing for |
 | 2026-12-11 | [Blog](/blog/everything-everywhere-all-at-once-the-other-way-to-fight/) | New post: "Everything Everywhere All at Once: The Other Way to Fight", the essay of my video on the film, in six acts, with the video narrated in Spanish on my YouTube channel |
 | 2026-12-11 | [Blog](/blog/) | Six recitations from my YouTube channel get their own post, each with its video and a painting in the public domain: Te quiero and Corazón coraza by Mario Benedetti, Canción contigo by José Ángel Buesa, Apegado a mí by Gabriela Mistral, Juan Rulfo's letter Querida Chachinita and Soneto de la dulce queja by Federico García Lorca |
-| 2026-12-11 | [Un lugar lejos del ruido](/spaces/mi-amigo-melquiades/) | The channel's page lists everything on the channel: the film essays and scenes, the recited poems, the prayers, Kuantan and the Shorts, each linked to its post when it has one |
+| 2026-12-11 | [Un lugar lejos del ruido](/spaces/un-lugar-lejos-del-ruido/) | The channel's page lists everything on the channel: the film essays and scenes, the recited poems, the prayers, Kuantan and the Shorts, each linked to its post when it has one |
 | 2026-12-11 | [Cinema](/spaces/cinema/) | Puss in Boots, Planet of the Apes, Joker, Shutter Island and Eternal Sunshine of the Spotless Mind now link their videos on my YouTube channel |
 | 2026-12-11 | [Cinema](/spaces/cinema/) | Everything Everywhere All at Once now links its post and its video, next to the scene they are built on |
 | 2026-12-11 | [Blog](/blog/nine-prayers-for-when-everything-is-noise/) | New post: "Nine Prayers for When Everything Is Noise", the nine prayers of the video I prayed on my YouTube channel over stained glass made in 3D, each one written out in Spanish |
 | 2026-12-11 | [Blog](/blog/en-paz-amado-nervo/) | New post: "En paz, Amado Nervo", the whole poem in Spanish with the video of my recitation of it on my YouTube channel |
-| 2026-12-01 | [Mi Amigo Melquiades](/spaces/mi-amigo-melquiades/) | The channel's trailer, "Detente un momento", is now on its page: two minutes in Spanish on what the channel is, from the noise we live in to the window where it stops |
+| 2026-12-01 | [Mi Amigo Melquiades](/spaces/un-lugar-lejos-del-ruido/) | The channel's trailer, "Detente un momento", is now on its page: two minutes in Spanish on what the channel is, from the noise we live in to the window where it stops |
 | 2026-11-30 | [Spaces](/spaces/) | New covers for four Spaces, each a work in the public domain: Caravaggio's Saint Jerome writing for Bible, Muybridge's galloping horse, photographed frame by frame before cinema existed, for Cinema, Doré's Satan from Milton's Paradise Lost, the fallen angel, for Literature and Degas's orchestra at the Opera for Music |
 | 2026-11-30 | [Music](/spaces/music/) | The Artist Spotlight section leaves the Music space |
-| 2026-11-29 | [Mi Amigo Melquiades](/spaces/mi-amigo-melquiades/) | The channel's address on YouTube now carries its name: @UnLugarLejosDelRuido. Every link to the channel on the site points there |
+| 2026-11-29 | [Mi Amigo Melquiades](/spaces/un-lugar-lejos-del-ruido/) | The channel's address on YouTube now carries its name: @UnLugarLejosDelRuido. Every link to the channel on the site points there |
 | 2026-11-29 | [Projects](/projects/prisoners-dilemma-cellular-automata/) | Two corrections in the cellular automata project: Tit For Tat is rule 170, as in the code (the text said 70), and the anti-automata does not do badly in every test: it starts near the top and falls as the rules it feeds on are eliminated |
 | 2026-11-29 | [Cinema](/spaces/cinema/) | Three films join the list: Macario (1960), beside my favorite masterpiece, The Green Knight (2021), among the adventure epics, and I, Robot (2004), among the sci-fi epics |
 | 2026-11-27 | [Cinema](/spaces/cinema/) | Memories of Murder and Se7en now link their videos on my YouTube channel, next to their posts |
@@ -38,7 +42,7 @@ A timeline of updates outlining new features, content, and enhancements made to 
 | 2026-11-24 | [Projects](/projects/phenotype/) | New project: Phenotype turns a photo of any face into a paper cut-out doll you can dress and save, all in your own browser, with no photo uploaded; give it two faces and it draws the doll that is their child |
 | 2026-11-24 | [Projects](/projects/kuantan/) | Kuantan is now also a film of 21 minutes, 12 seconds and 9 frames, with music written from its own palettes: each palette a chord, each color a voice, each design the sound of its tool. The project page shows it and tells how the music is made |
 | 2026-11-21 | [Blog](/blog/felis-ignis/) | New post: "Felis Ignis: An Ontological Ascension Before the Infinite Fire of Its Own Becoming", an acrylic on canvas read state by state, as the critics saw it |
-| 2026-11-21 | [Un lugar lejos del ruido](/spaces/mi-amigo-melquiades/) | The channel is now called "Un lugar lejos del ruido": its Space takes the new name, tells why, and has a new cover, Caesar's window over a painting of mine; the handle and the story of Melquíades stay |
+| 2026-11-21 | [Un lugar lejos del ruido](/spaces/un-lugar-lejos-del-ruido/) | The channel is now called "Un lugar lejos del ruido": its Space takes the new name, tells why, and has a new cover, Caesar's window over a painting of mine; the handle and the story of Melquíades stay |
 | 2026-11-13 | [Projects](/projects/kuantan/) | Kuantan paints on phones with the palette it names: some phones mixed up the colours, so "Red, black, white" came out red, blue and yellow |
 | 2026-11-12 | [Projects](/projects/kuantan/) | In Kuantan, Drops no longer splits into straight-edged pieces after a while, and in Ink rings the rings squeezed against a new drop read as one fine line instead of grain |
 | 2026-11-12 | [Home](/) | The Caesar's Window at the top of the homepage is now painted with marbled paper that moves, and pressing it lets the paper grow until it fills the screen, a title card with my photo and name over it |
@@ -102,7 +106,7 @@ A timeline of updates outlining new features, content, and enhancements made to 
 | 2026-10-04 | [Projects](/projects/postgresql-docs-rag/) | New project: "PostgreSQL Docs RAG", where the table of contents defines the chunks and a mis-calibrated out-of-scope threshold gets caught and fixed |
 | 2026-10-03 | [Projects](/projects/texas-holdem-preflop-trainer/) | New project: "Texas Hold'em Preflop", with the exact odds of all 169 starting hands and five tools to explore them |
 | 2026-10-03 | [About](/about/#my-favorite-book) | New "My favorite book" section, with a button that brings yellow butterflies drifting in across the page — catch one and it shows a line of the novel |
-| 2026-10-03 | [Mi Amigo Melquiades](/spaces/mi-amigo-melquiades/) | The story behind the channel name now lives in its own Space, with a new cover: Melquíades' parchments sealed by an ouroboros |
+| 2026-10-03 | [Mi Amigo Melquiades](/spaces/un-lugar-lejos-del-ruido/) | The story behind the channel name now lives in its own Space, with a new cover: Melquíades' parchments sealed by an ouroboros |
 | 2026-10-03 | [Blog](/blog/le-petit-prince-chapitre-21/) | "Chapitre XXI" is now set like the printed page, with French typography and the fox illustrations as plates |
 | 2026-10-03 | [Blog](/blog)                   | Summaries across every list are trimmed to three lines, so rows line up |
 | 2026-10-02 | [Bible](/spaces/bible/)         | Added 7 new verses |
