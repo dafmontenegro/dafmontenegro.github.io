@@ -3,7 +3,7 @@ title: "Who am I?"
 description: "Who is Daniel Felipe Montenegro? A Systems and Computer Engineer and AI software developer who builds AI platforms and loves cinema, music and literature."
 summary: "By day, I'm a passionate software developer who loves to dive into code with the purpose of building solutions that impact people's everyday lives. By night? I'm exploring cinema, music, literature, and a little bit of poetry; sometimes all at once, because all those things remind me that I'm alive."
 Date: 2024-10-12
-lastmod: 2026-11-07
+lastmod: 2026-12-23
 images: ["img/og-about.jpg"]
 tags: []
 showBreadcrumbs: false
@@ -16,7 +16,7 @@ butterflies: true
 ## My Professional Journey
 I'm a **Systems and Computer Engineer**, a licensed professional engineer and an **AI software developer**. My work lives where **artificial intelligence meets real-world systems**: designing the platforms that let AI assistants work **safely and reliably** with the tools and data people depend on every day.
 
-Today I work as a **Technology Solutions Analyst**. I lead the technical side of corporate technology projects: **architecture, vendors and delivery to operations**.
+Today I work as a **Technology Solutions Analyst**. I lead the technical side of corporate technology projects, many of them with **artificial intelligence on Azure**: from the **architecture**, the security and the costs to the vendors and the **delivery to operations**. And I still write code.
 
 Before that, I designed and built from the ground up an **AI platform based on the Model Context Protocol (MCP)**, and led the team that carried it forward. It is a single core that takes care of what every integration needs (**identity, permissions, credentials and observability**), so new integrations can be switched on or off through configuration, with no redeployments. Every change that touches real data is **previewed and confirmed by a person** before it runs, and every action leaves a trace. I also built **AI-driven QA** that tries to break the system before anyone else does.
 
@@ -26,7 +26,7 @@ I studied **Systems and Computer Engineering** at the **Universidad Nacional de 
 
 Some of the people I met there did more than teach a course. **Joanita Barbosa**, an architect, taught the art appreciation electives that gave me the habit of stopping to look. **Francisco Meluk Orozco** and the engineer **Ricardo Perdomo González** trusted a student to create [Raspberry Pi 101 UNAL](/projects/raspberry-pi-101-unal/) beside them. And **Juan David García Arteaga**, after directing my thesis, shared with me Mónica Páez's artworks, [La traición necesaria](/projects/la-traicion-necesaria/) and [Visiones inestables](/projects/visiones-inestables/). Today I am working with Mónica and Juan David again: I support her on *El ojo en el espejo*, her artwork for the XIV Premio Luis Caballero, alongside him and the interdisciplinary team she brought together, with artists, architects, musicians, writers and more, toward its presentation in 2027. I keep learning from all of them.
 
-I keep learning: in October 2026 I earned **Microsoft Certified: Azure Fundamentals**, in November **Microsoft Certified: Azure AI Fundamentals**, and every certification and course certificate I hold is on my [Certifications](/certifications/) page.
+I keep learning: in October 2026 I earned **Microsoft Certified: Azure Fundamentals**, in November **Microsoft Certified: Azure AI Fundamentals**, and I am preparing for more **Azure certifications**. Every certification and course certificate I hold is on my [Certifications](/certifications/) page.
 
 {{< ask-roz style="line" >}}
 
@@ -159,6 +159,6 @@ Definitely yes, and to continue, there are plenty of **related sections**:
 - My music space in [/spaces/music](/spaces/music).
 - My cinema space in [/spaces/cinema](/spaces/cinema).
 - My sense of humor in [/spaces/south-park](/spaces/south-park/).
-- The story behind my YouTube channel in [/spaces/mi-amigo-melquiades](/spaces/mi-amigo-melquiades/).
+- The story behind my YouTube channel in [/spaces/un-lugar-lejos-del-ruido](/spaces/un-lugar-lejos-del-ruido/).
 
 **Want to see how things evolve?** Keep track of all the changes and updates on the site at [/changelog](/changelog).
