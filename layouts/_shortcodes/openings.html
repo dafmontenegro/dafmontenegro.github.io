@@ -1,0 +1,9 @@
+{{- /* The openings trainer: walk through a line, then play it from memory.
+
+       Pair it with `openings: true` in the page's front matter, which is what makes
+       layouts/_partials/extend-head.html load the stylesheet, the script and the lines.
+       The script finds this element by data-openings and draws the pieces from the file
+       named in data-pieces. */ -}}
+<div class="openings not-prose" data-openings data-pieces="{{ "vendor/cburnett/pieces.svg" | relURL }}">
+  <noscript><p>The trainer needs JavaScript. The ten lines are written out further down this page.</p></noscript>
+</div>

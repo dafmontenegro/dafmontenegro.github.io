@@ -132,6 +132,22 @@
     {{ end }}
   {{ end }}
 {{ end }}
+
+{{/* Pages that set `openings` carry the chess openings trainer (the `openings` shortcode).
+     Its ten lines travel inline because they are a few kilobytes; the drawings of the
+     pieces are a file of their own in static/vendor/cburnett/, beside their licence. */}}
+{{ if .Params.openings }}
+  {{ with resources.Get "css/openings.css" | minify | fingerprint site.Params.fingerprintAlgorithm }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" />
+  {{ end }}
+  {{ with resources.Get "data/openings/lines.json" }}
+    <script type="application/json" id="openings-lines">{{ .Content | transform.Unmarshal | jsonify | safeJS }}</script>
+  {{ end }}
+  {{ with resources.Get "js/openings.js" | minify | fingerprint site.Params.fingerprintAlgorithm }}
+    <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+  {{ end }}
+{{ end }}
+
 {{/* Pages that set `certifications` list the credentials of data/certifications.json
      through the `certifications` shortcode; its stylesheet is small and used by that
      page alone, so it loads here instead of riding along in the site-wide bundle. */}}

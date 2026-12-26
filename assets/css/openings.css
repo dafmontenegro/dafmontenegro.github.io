@@ -1,0 +1,132 @@
+/* openings.css: the openings trainer.
+ *
+ * Loaded only by pages that set `openings` in their front matter, from
+ * layouts/_partials/extend-head.html. Congo switches themes with a `dark` class on
+ * <html>, so the dark values live under `.dark`. The trainer lays itself out by its own
+ * width (a container query), not the window's: one column in an article, two where
+ * there is room.
+ */
+.openings {
+  --ob-ink: rgb(var(--color-neutral-900));
+  --ob-soft: rgb(var(--color-neutral-600));
+  --ob-line: rgb(var(--color-neutral-300));
+  --ob-pick: rgb(var(--color-primary-100));
+  --ob-red: rgb(var(--color-primary-700));
+  --ob-on-red: #fff;
+  --ob-green: #3f7a3a;
+  /* The board. Soft greens; the mark of the last move is yellow, never red, so that it
+     does not depend on telling red from green. */
+  --ob-light: #eef2dc;
+  --ob-dark: #7fa36b;
+  --ob-mark: rgba(250, 204, 21, 0.55);
+  --ob-ring: #14301a;
+  container-type: inline-size;
+  margin: 1.5rem 0 2rem;
+  scroll-margin-top: 1rem;
+  color: var(--ob-ink);
+  line-height: 1.5;
+}
+.dark .openings {
+  --ob-ink: rgb(var(--color-neutral-100));
+  --ob-soft: rgb(var(--color-neutral-400));
+  --ob-line: rgb(var(--color-neutral-600));
+  --ob-pick: rgb(var(--color-primary-950));
+  --ob-red: rgb(var(--color-primary-400));
+  --ob-on-red: rgb(var(--color-neutral-950));
+  --ob-green: #9ccf8d;
+  --ob-light: #d3dfbd;
+  --ob-dark: #64905a;
+}
+.openings * { box-sizing: border-box; min-width: 0; }
+.openings p, .openings h3 { margin: 0; }
+.ob-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.openings [hidden] { display: none !important; }
+
+.ob-app { display: grid; gap: 1.75rem 2.5rem; grid-template-columns: minmax(0, 1fr); max-width: 35rem; }
+@container (min-width: 50rem) {
+  .ob-app { grid-template-columns: minmax(0, 35rem) minmax(16rem, 1fr); max-width: none; }
+}
+
+.openings .ob-name { font-size: 1.3rem; font-weight: 800; line-height: 1.25; color: inherit; }
+.ob-code { color: var(--ob-red); }
+.openings .ob-base { margin-top: 0.4rem; }
+.ob-base strong { color: inherit; font-weight: 600; }
+.openings .ob-plan { margin: 0.25rem 0 0.75rem; color: var(--ob-soft); }
+
+.ob-board {
+  display: grid; grid-template-columns: repeat(8, minmax(0, 1fr));
+  width: 100%; aspect-ratio: 1; border-radius: 0.375rem;
+  touch-action: manipulation; user-select: none; -webkit-user-select: none;
+}
+.ob-sq {
+  position: relative; aspect-ratio: 1; margin: 0; padding: 0; border: 0; border-radius: 0;
+  background: var(--ob-light); color: #14301a; cursor: default; font: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+.ob-sq:first-child { border-top-left-radius: 0.375rem; }
+.ob-sq:nth-child(8) { border-top-right-radius: 0.375rem; }
+.ob-sq:nth-child(57) { border-bottom-left-radius: 0.375rem; }
+.ob-sq:last-child { border-bottom-right-radius: 0.375rem; }
+.ob-sq.ob-dark { background-color: var(--ob-dark); }
+.ob-sq.ob-last { background-image: linear-gradient(var(--ob-mark), var(--ob-mark)); }
+.ob-sq.ob-own { cursor: grab; touch-action: none; }
+.ob-sq.ob-sel { background-image: linear-gradient(var(--ob-mark), var(--ob-mark)); box-shadow: inset 0 0 0 3px var(--ob-ring); }
+.ob-sq.ob-hint { box-shadow: inset 0 0 0 3px #b91c1c, inset 0 0 0 5px #fff; }
+.ob-sq:focus-visible { outline: 3px solid var(--ob-ring); outline-offset: -3px; box-shadow: inset 0 0 0 5px #fff; z-index: 1; }
+.ob-top { z-index: 3; }
+.ob-sq.ob-drag { cursor: grabbing; }
+.ob-sq svg.ob-x { position: absolute; inset: 3%; width: 94%; height: 94%; margin: 0; display: block; pointer-events: none; }
+.ob-sq::before, .ob-sq::after { position: absolute; font-size: 0.68rem; line-height: 1; font-weight: 600; pointer-events: none; }
+.ob-sq::before { content: attr(data-rank); left: 3px; top: 3px; }
+.ob-sq::after { content: attr(data-file); right: 3px; bottom: 3px; }
+
+.ob-letters { border: 1px solid var(--ob-line); }
+.ob-letters .ob-sq, .ob-letters .ob-sq.ob-dark { background-color: transparent; color: var(--ob-ink); border: 0.5px solid var(--ob-line); }
+.ob-letters .ob-x { position: absolute; inset: 0; display: grid; place-items: center; font: 400 clamp(1.05rem, 6cqi, 1.75rem)/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.ob-letters .ob-sq.ob-sel { box-shadow: inset 0 0 0 3px var(--ob-ink); }
+.ob-letters .ob-sq.ob-hint { box-shadow: inset 0 0 0 3px var(--ob-red); }
+.ob-letters .ob-sq:focus-visible { outline-color: var(--ob-ink); box-shadow: none; }
+
+.ob-track { height: 4px; margin-top: 0.5rem; border-radius: 2px; background: var(--ob-line); overflow: hidden; }
+.ob-track i { display: block; height: 100%; background: var(--ob-green); transition: width 0.2s; }
+
+.openings .ob-say { min-height: 4.6em; margin-top: 0.75rem; font-size: 1.05rem; }
+.openings .ob-bad { color: var(--ob-red); font-weight: 600; }
+.openings .ob-won { color: var(--ob-green); font-weight: 600; }
+
+.ob-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.ob-btn {
+  min-height: 2.75rem; padding: 0.4rem 0.9rem; font: inherit; color: inherit; cursor: pointer;
+  background: none; border: 1px solid var(--ob-line); border-radius: 0.5rem;
+}
+.ob-btn:disabled { opacity: 0.45; cursor: default; }
+.ob-btn.ob-go { background: var(--ob-red); border-color: var(--ob-red); color: var(--ob-on-red); font-weight: 600; }
+.ob-look { margin-inline-start: auto; }
+.ob-btn:focus-visible, .ob-move:focus-visible, .ob-line:focus-visible { outline: 3px solid var(--ob-red); outline-offset: 2px; }
+
+.ob-moves { display: flex; flex-wrap: wrap; align-items: center; gap: 0.1rem; margin-top: 0.75rem; min-height: 2.25rem; font-size: 0.95rem; color: var(--ob-soft); }
+.ob-n { padding-inline-start: 0.35rem; }
+.ob-move { min-height: 2.25rem; padding: 0.2rem 0.4rem; font: inherit; color: var(--ob-ink); background: none; border: 0; border-radius: 0.375rem; cursor: pointer; }
+.ob-move:disabled { cursor: default; }
+.ob-move[aria-current] { background: var(--ob-pick); font-weight: 600; }
+.ob-cut { width: 2px; height: 1.25rem; margin: 0 0.4rem; background: var(--ob-red); }
+
+.openings .ob-h { font-size: 1.15rem; font-weight: 800; line-height: 1.25; }
+.openings .ob-tally { margin: 0.1rem 0 0.6rem; color: var(--ob-soft); }
+.ob-list { border-top: 1px solid var(--ob-line); }
+.ob-line {
+  position: relative; display: grid; grid-template-columns: 3em minmax(0, 1fr) auto; gap: 0.5rem; align-items: center;
+  width: 100%; min-height: 2.9rem; padding: 0.5rem 0.6rem; font: inherit; color: inherit; text-align: start; cursor: pointer;
+  background: none; border: 0; border-bottom: 1px solid var(--ob-line);
+}
+.ob-line b { font-weight: 600; }
+.ob-line[aria-current] { background: var(--ob-pick); }
+.ob-t small { margin-inline-start: 0.5rem; padding: 0.05rem 0.4rem; font-size: 0.75rem; border: 1px solid var(--ob-line); border-radius: 1rem; color: var(--ob-soft); }
+.ob-k { font-size: 0.9rem; color: var(--ob-soft); }
+.ob-line i { position: absolute; left: 0; bottom: -1px; height: 3px; background: var(--ob-green); }
+
+@media (hover: hover) {
+  .ob-btn:not(.ob-go):not(:disabled):hover, .ob-move:not(:disabled):hover, .ob-line:not([aria-current]):hover { background: rgba(var(--color-neutral-500), 0.14); }
+  .ob-btn.ob-go:hover { filter: brightness(1.08); }
+}
+@media (prefers-reduced-motion: reduce) { .ob-track i { transition: none; } }

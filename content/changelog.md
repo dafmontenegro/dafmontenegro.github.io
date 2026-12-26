@@ -14,6 +14,7 @@ A timeline of updates outlining new features, content, and enhancements made to 
 
 | Date       | Area                            | Info |
 | ---------- | ------------------------------- | ---- |
+| 2026-12-26 | [Projects](/projects/openings-by-heart/) | New project: "Openings by Heart", a trainer for ten classic chess openings: walk through a line, then play it from memory |
 | 2026-12-26 | [Blog](/blog/emaus-retreat/) | New post: "Retiro de Emaús", the VI Retiro de Emaús Hombres of the Universidad Nacional de Colombia, in two photographs |
 | 2026-12-23 | [Un lugar lejos del ruido](/spaces/un-lugar-lejos-del-ruido/) | The channel's page has its own name in its address too; the old one, from when it was called Mi Amigo Melquiades, still takes you there |
 | 2026-12-23 | [Blog](/blog/silver-linings-playbook-the-letter-you-needed/) | New post: "Silver Linings Playbook: The Letter You Needed", the essay of my video on the film: two letters, and the poem behind the word Pat tapes to his wall |
