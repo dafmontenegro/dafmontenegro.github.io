@@ -1,0 +1,31 @@
+{{- /* A passage of the Bible set as a quotation: the text, then its reference and the
+       translation it was taken from, under it and apart from it.
+
+       A Markdown blockquote keeps the reference inside the quote, so the theme's closing
+       mark lands after the reference instead of after the passage. Here the reference is
+       the figure's caption, and the marks close where the passage does.
+
+       Parameters:
+           ref     - (Required) the passage, e.g. "Juan 19:26"
+           version - (Required) the translation, e.g. "Dios Habla Hoy (DHHDK)"
+           lang    - (Optional) language of the text, "es" by default
+
+       The inner text is emitted verbatim, never parsed as Markdown, and its line breaks
+       are kept: some translations open a line for each voice. Styles in
+       assets/css/custom.css. */ -}}
+{{- $ref := .Get "ref" -}}
+{{- $version := .Get "version" -}}
+{{- if not (and $ref $version) -}}
+  {{- errorf "verse: ref and version are required (%s)" .Page.File.Path -}}
+{{- end -}}
+<figure class="cw-verse">
+  <blockquote lang="{{ .Get "lang" | default "es" }}">
+    <p>
+      {{- range $i, $line := split (trim .Inner "\n\r \t") "\n" -}}
+        {{- if $i }}<br>{{ end -}}
+        {{- trim $line "\r" -}}
+      {{- end -}}
+    </p>
+  </blockquote>
+  <figcaption><cite>{{ $ref }}</cite><span>{{ $version }}</span></figcaption>
+</figure>

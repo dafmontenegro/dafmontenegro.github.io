@@ -262,3 +262,16 @@ button.cw-badge:focus-visible {
 .cw-palettes span { display: block; font-size: 0.85rem; line-height: 1.45; color: rgb(var(--color-neutral-600)); }
 .dark .cw-palettes span { color: rgb(var(--color-neutral-400)); }
 .cw-palettes span p { margin: 0; }
+
+/* ------------------------------------------------------------------- Verses */
+
+/* A passage of the Bible (layouts/_shortcodes/verse.html). As in the Literature space,
+   the rule runs beside the whole piece, so the reference reads as its last line. */
+.cw-verse { margin: 2.75rem 0; padding-inline-start: 1.5rem; border-inline-start: 3px solid rgb(var(--color-primary-600)); }
+.dark .cw-verse { border-inline-start-color: rgb(var(--color-primary-500)); }
+.cw-verse blockquote { margin: 0; padding: 0; border: 0; font-size: 1.25rem; font-weight: 400; line-height: 1.7; }
+.cw-verse blockquote p { margin: 0; }
+.cw-verse figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.75rem; margin-top: 1rem; font-size: 0.875rem; line-height: 1.6; color: rgb(var(--color-neutral-600)); }
+.dark .cw-verse figcaption { color: rgb(var(--color-neutral-400)); }
+.cw-verse cite { font-size: 1rem; font-style: normal; font-weight: 600; color: rgb(var(--color-neutral-900)); }
+.dark .cw-verse cite { color: rgb(var(--color-neutral)); }
