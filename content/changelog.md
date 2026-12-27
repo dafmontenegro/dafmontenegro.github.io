@@ -16,6 +16,7 @@ A timeline of updates outlining new features, content, and enhancements made to 
 | ---------- | ------------------------------- | ---- |
 | 2026-12-27 | [Blog](/blog/hellblade-senuas-sacrifice-a-love-story/) | New post: "Hellblade: Senua's Sacrifice, a Love Story", Senua's journey and the Norse myths behind it, the short version of my 45-minute video |
 | 2026-12-27 | [Blog](/blog/silver-linings-playbook-the-letter-you-needed/#the-poem) | "Silver Linings Playbook: The Letter You Needed" now holds the video that grew out of it: Longfellow's Excelsior, recited whole |
+| 2026-12-27 | [Blog](/blog/what-i-once-felt/) | New post: "What I Once Felt", the prose poem of my 2023 video about Eternal Sunshine of the Spotless Mind, in Spanish and in English |
 | 2026-12-27 | [Blog](/blog/i-dont-remember-his-name/) | New post: "I Don't Remember His Name", the true story of a teacher, a punishment chair and a borrowed book, with the animated video I made of it |
 | 2026-12-27 | [Blog](/blog/novena-de-aguinaldos/) | New post: "Novena de Aguinaldos", the whole Christmas novena as it is prayed in Colombia, written out in Spanish, with the nine videos in which I pray it |
 | 2026-12-27 | [Un lugar lejos del ruido](/spaces/un-lugar-lejos-del-ruido/) | The channel's page adds its first animated story, Hellblade, Caravaggio's Matthew, Longfellow's Excelsior and the Shorts of the last days |

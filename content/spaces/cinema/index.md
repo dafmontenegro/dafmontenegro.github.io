@@ -151,7 +151,7 @@ This scene is the heart of a post on my blog, [Everything Everywhere All at Once
 - **Nightmare Alley (2021)**
 - **Dogman (2023)**
 - **Shutter Island (2010).** I wrote about it in [A House in the Middle of Nowhere](/blog/a-house-in-the-middle-of-nowhere/), with its video from my YouTube channel.
-- **Eternal Sunshine of the Spotless Mind (2004).** It has a video on my YouTube channel: [El Ánima de Eterno Resplandor de una Mente sin Recuerdos](https://youtu.be/SMkNUe9sSj8).
+- **Eternal Sunshine of the Spotless Mind (2004).** I wrote a prose poem about it and recited it in a video: [What I Once Felt](/blog/what-i-once-felt/).
 
 ---
 

@@ -69,7 +69,7 @@ And the scenes that stay with me, one character or one idea each:
 - [The Soul of Shutter Island](/blog/a-house-in-the-middle-of-nowhere/)
 - [APES TOGETHER STRONG · Caesar](https://youtu.be/DgUkg3K1TZE)
 - [El Ánima de Calypso y Davy Jones](https://youtu.be/HPFnLXkwkIg)
-- [El Ánima de Eterno Resplandor de una Mente sin Recuerdos](https://youtu.be/SMkNUe9sSj8)
+- [El Ánima de Eterno Resplandor de una Mente sin Recuerdos](/blog/what-i-once-felt/)
 - [Pepe Grillo · El Gato con Botas: el último deseo](https://youtu.be/axyLvbwADqU)
 - [El Lobo · El Gato con Botas: el último deseo](https://youtu.be/9Uppd-gWHpU)
 - [Joker: el poder de vencer un mal día](https://youtu.be/zdzPV_x57_o), the first video of all
