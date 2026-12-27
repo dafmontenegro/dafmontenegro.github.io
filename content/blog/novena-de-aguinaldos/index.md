@@ -4,7 +4,6 @@ description: "The Christmas novena prayed in Colombia from December 16 to 24, co
 summary: "Nine days of prayer on the way to Christmas, as they are prayed in Colombia from December 16 to 24: every prayer written out in Spanish, and a video to pray each day with me."
 date: 2026-12-24
 lastmod: 2026-12-24
-draft: true
 featureAlt: "Mary and two smiling angels lean over the newborn Child, whose own light illuminates their faces in the dark"
 coverAlt: "Mary and two smiling angels lean over the newborn Child, whose own light illuminates their faces in the dark"
 coverCaption: "Gerard van Honthorst, Adoration of the Child, c. 1620."
@@ -224,3 +223,55 @@ El mundo, sumido en la oscuridad y el malestar, buscando y no encontrando el ali
 El Padre Eterno se halla, si es lícito emplear esta expresión, adorablemente impaciente por dar a su Hijo único al mundo, y verle ocupar su puesto entre las criaturas visibles. El Espíritu Santo arde en deseos de presentar a la luz del día esta santa humanidad tan bella que él mismo ha formado con tan especial y divino esmero.
 
 En cuanto al Divino Niño, objeto de tantos anhelos, recordemos que hacia nosotros avanza lo mismo que hacia Belén. Apresuremos con nuestro deseo el momento de su llegada; purifiquemos nuestras almas para que sean su mística morada, y nuestros corazones para que sean su mansión terrenal; que nuestros actos de mortificación y desprendimiento preparen los caminos del Señor y hagan rectos sus senderos.
+
+### Octavo día, 23 de diciembre
+
+{{< youtube id="3lgdePjx1HU" loading="lazy" >}}
+
+Llegan a Belén José y María, buscando hospedaje en los mesones; pero no lo encuentran, ya por hallarse todo ocupado, ya porque se les desechase a causa de su pobreza. Empero, nada puede turbar la paz interior de los que están fijos en Dios.
+
+Si José experimentaba sorpresa cuando era rechazado de casa en casa, porque pensaba en María y en el Niño, sonreíase también con santa tranquilidad cuando fijaba sus miradas en su casta esposa.
+
+El Niño aún no nacido regocijábase de aquellas negativas que eran el preludio de sus humillaciones venideras.
+
+Cada voz áspera, el ruido de cada puerta que se cerraba ante ellos, era lo que había venido a buscar. El deseo de esas humillaciones era lo que había contribuido a hacerle tomar la forma humana.
+
+¡Oh, Divino Niño de Belén! Estos días que tantos han pasado en fiestas y diversiones, o descansando muellemente en cómodas y ricas mansiones, han sido para vuestros padres un día de fatiga y vejaciones de toda clase.
+
+¡Ay! El espíritu de Belén es el del mundo que ha olvidado a Dios.
+
+¡Cuántas veces no ha sido también el nuestro! ¿No cerramos continuamente con ruda ignorancia la puerta a los llamamientos de Dios, que nos solicita convertirnos, o santificarnos, o conformarnos con su voluntad?
+
+¿No hacemos mal uso de nuestras penas, desconociendo su carácter celestial, con que cada uno a su modo lo lleva grabado en sí? Dios viene a nosotros muchas veces en la vida, pero no conocemos su faz, o le reconocemos hasta que nos vuelve la espalda y se aleja después de nuestra negativa.
+
+Se pone el sol de 24 de diciembre detrás de los tejados de Belén, y sus últimos rayos doran las cimas de las rocas escarpadas que lo rodean. Hombres groseros codean rudamente al Señor en las calles de aquella aldea oriental, y cierran sus puertas al ver a su madre.
+
+La bóveda de los cielos aparece purpurina por encima de aquellas colinas frecuentadas por los pastores. Las estrellas van apareciendo una tras otra. Algunas horas más, y aparecerá el Verbo Eterno.
+
+### Noveno día, 24 de diciembre
+
+{{< youtube id="mTchHsDPpiU" loading="lazy" >}}
+
+La noche ha cerrado del todo en las campiñas de Belén. Desechados por los hombres, y viéndose sin abrigo, María y José han salido de la inhospitalaria población y se han refugiado en una gruta que se encontraba al pie de la colina.
+
+Seguía a la reina de los ángeles el jumento que le había servido de humilde cabalgadura durante el viaje, y en aquella cueva hallaron un manso buey, dejado allí probablemente por algunos de los caminantes que habían ido a buscar hospedaje en la ciudad.
+
+El Divino Niño, desconocido por sus criaturas racionales, va a tener que acudir a las irracionales para que calienten con su tibio aliento la atmósfera helada de esa noche de invierno, y le manifiesten con esto y con su humilde actitud el respeto y la adoración que le había negado Belén.
+
+La rojiza linterna que José tiene en la mano ilumina tenuemente ese pobrísimo recinto, ese pesebre lleno de paja que es figura profética de las maravillas del altar, y de la íntima y prodigiosa unión eucarística que Jesús ha de contraer con los hombres.
+
+María está en oración en medio de la gruta, y así van pasando silenciosamente las horas de esa noche llena de misterio.
+
+Pero ha llegado la medianoche, y de repente vemos dentro de ese pesebre, poco antes vacío, al Divino Niño esperado, vaticinado, deseado durante cuatro mil años con inefable anhelo.
+
+A sus pies se postra su Santísima Madre, en los transportes de una adoración de la cual nada puede dar idea. José también se acerca y le rinde el homenaje con que inaugura su misterioso e imponderable oficio de padre adoptivo del Redentor de los hombres.
+
+La multitud de ángeles que descienden de los cielos a contemplar esa maravilla sin par, dejan estallar su alegría y hacen vibrar en los aires las armonías de ese Gloria in excelsis, que es el eco de la oración que se produce en torno del Altísimo, hecha perceptible por un instante a los oídos de la pobre Tierra.
+
+Convocados por ellos, vienen en tropel los pastores de la comarca a adorar al recién nacido y a presentarle sus humildes ofrendas.
+
+Ya brilla en Oriente la misteriosa estrella de Jacob, y ya se pone en marcha hacia Belén la caravana espléndida de los Reyes Magos, que dentro de pocos días vendrán a depositar a los pies del Divino Niño el oro, el incienso y la mirra, que son símbolos de la caridad, la oración y la mortificación.
+
+¡Oh, adorado Niño! Nosotros también, los que hemos hecho esta novena para prepararnos al día de vuestra Navidad, queremos ofreceros nuestra pobre adoración. ¡No la rechacéis! ¡Venid a nuestras almas, venid a nuestros corazones llenos de amor!
+
+Encended en ellos la devoción a vuestra santa infancia, no intermitente y sólo circunscrita al tiempo de vuestra Navidad, sino siempre y en todos los tiempos; devoción que, fielmente practicada y celosamente propagada, nos conduzca a la vida eterna, librándonos del pecado y sembrando en nosotros todas las virtudes cristianas.
