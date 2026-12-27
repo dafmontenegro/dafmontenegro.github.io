@@ -80,7 +80,7 @@ And the scenes that stay with me, one character or one idea each:
 
 ### Poems and letters, recited
 
-- [Excelsior, Henry Wadsworth Longfellow](https://youtu.be/7duKyfPTfsQ)
+- [Excelsior, Henry Wadsworth Longfellow](/blog/silver-linings-playbook-the-letter-you-needed/#the-poem)
 - [En paz, Amado Nervo](/blog/en-paz-amado-nervo/)
 - [Toco tu boca, Julio Cortázar](/blog/toco-tu-boca-julio-cortazar/)
 - [Amémonos, Manuel M. Flores](/blog/amemonos-manuel-m-flores/)

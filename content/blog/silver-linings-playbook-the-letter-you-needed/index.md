@@ -3,7 +3,7 @@ title: "Silver Linings Playbook: The Letter You Needed"
 description: "Silver Linings Playbook through its two letters, one that lies out of love and one that tells the truth, and the poem behind Pat's favorite word: the essay of my video."
 summary: "In this story there are two letters: one that lies out of love, and one that tells the truth. And a word taped to a wall, Excelsior, that almost nobody knows is a poem."
 date: 2026-12-13
-lastmod: 2026-12-23
+lastmod: 2026-12-27
 featureAlt: "A sheet of paper taped to a tiled wall with EXCELSIOR written across it by hand"
 coverAlt: "A sheet of paper taped to a tiled wall with EXCELSIOR written across it by hand"
 coverCaption: "[Silver Linings Playbook (2012). IMDb](https://www.imdb.com/title/tt1045658/)"
@@ -48,6 +48,10 @@ His plan is to win her back: to get in shape, to recover his job and to read eve
 An old man warns him of the storm, and the young man doesn't listen. A maiden asks him to stay, and he keeps climbing. They find him half-buried in the snow, still holding his banner. Longfellow explained that the young man turns down three things: **the peace of home, the old man's advice and the love of a woman**. He climbs alone, and he dies alone.
 
 ![A man seen from behind on a rocky summit, looking over a sea of fog](img/friedrich-wanderer-above-the-sea-of-fog.jpg "Caspar David Friedrich, Wanderer above the Sea of Fog, c. 1818.")
+
+While I was making the video of this essay, the poem stayed with me, and it ended up **becoming a video of its own**. In it I recite it whole, in Pombo's Spanish, over paintings of the Alps and the engravings of an illustrated edition of 1877:
+
+{{< youtube id="7duKyfPTfsQ" loading="lazy" >}}
 
 That is how Pat starts the film: alone, with his banner taped to the wall, climbing toward a single summit called Nikki. The question is whether he will end up like the young man in the poem.
 
