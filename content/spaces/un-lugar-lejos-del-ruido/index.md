@@ -56,7 +56,7 @@ True stories of mine, written, told and animated by me:
 
 Narrated essays on films, made from my own posts, with my voice, my script and original music:
 
-- [Hellblade: Senua's Sacrifice, una historia de amor](https://youtu.be/RaZRGmGit7I) (2026), the only video game on the list
+- [Hellblade: Senua's Sacrifice, una historia de amor](/blog/hellblade-senuas-sacrifice-a-love-story/) (2026), the only video game on the list
 - [El lado bueno de las cosas (Los juegos del destino): la carta que necesitabas](/blog/silver-linings-playbook-the-letter-you-needed/) (2026)
 - [Todo en todas partes al mismo tiempo: la otra forma de pelear](/blog/everything-everywhere-all-at-once-the-other-way-to-fight/) (2026)
 - [Memories of Murder: la película que miró a su asesino](/blog/memories-of-murder/) (2026)
