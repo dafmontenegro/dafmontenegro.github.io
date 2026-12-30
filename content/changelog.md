@@ -14,6 +14,7 @@ A timeline of updates outlining new features, content, and enhancements made to 
 
 | Date       | Area                            | Info |
 | ---------- | ------------------------------- | ---- |
+| 2026-12-30 | [Baltazar Montenegro](/spaces/baltazar-montenegro/) | New space: "Baltazar Montenegro", the name I sign my raps with and where it comes from, with "El silencio de los buenos" and "El diablo está sin trabajo", their videos and their lyrics |
 | 2026-12-27 | [Blog](/blog/hellblade-senuas-sacrifice-a-love-story/) | New post: "Hellblade: Senua's Sacrifice, a Love Story", Senua's journey and the Norse myths behind it, the short version of my 45-minute video |
 | 2026-12-27 | [Blog](/blog/silver-linings-playbook-the-letter-you-needed/#the-poem) | "Silver Linings Playbook: The Letter You Needed" now holds the video that grew out of it: Longfellow's Excelsior, recited whole |
 | 2026-12-27 | [Blog](/blog/what-i-once-felt/) | New post: "What I Once Felt", the prose poem of my 2023 video about Eternal Sunshine of the Spotless Mind, in Spanish and in English |
