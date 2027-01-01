@@ -134,6 +134,8 @@ This scene is the heart of a post on my blog, [Everything Everywhere All at Once
 
 ![The Devil All the Time poster](img/the-devil-all-the-time.jpg "[The Devil All the Time (2020). IMDb](https://www.imdb.com/title/tt7395114/)")
 
+I wrote about it, [The Devil All the Time: Luck, or God?](/blog/the-devil-all-the-time-luck-or-god/), and told it whole, in Spanish, in a video on my YouTube channel.
+
 ### Honorable Mentions:
 - **Nightcrawler (2014)**
 - **Se7en (1995).** Its ending left me with a question I couldn't shake, so I wrote about it, [Se7en: The Death of Mills?](/blog/se7en-the-death-of-mills/), and made it a video narrated in Spanish on my YouTube channel, [Se7en: el pecado que John Doe dejó abierto](https://youtu.be/8uaxA_hPdxA)
