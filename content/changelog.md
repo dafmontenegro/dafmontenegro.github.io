@@ -14,6 +14,9 @@ A timeline of updates outlining new features, content, and enhancements made to 
 
 | Date       | Area                            | Info |
 | ---------- | ------------------------------- | ---- |
+| 2027-01-01 | [Blog](/blog/the-devil-all-the-time-luck-or-god/) | New post: "The Devil All the Time: Luck, or God?", a cross, a pistol and a question the film never answers, the short version of my 52-minute video |
+| 2027-01-01 | [Blog](/blog/desiderata-max-ehrmann/) | New post: "Desiderata, Max Ehrmann", the whole poem in my own Spanish translation, with my recitation and the story of why the world dated it 1692 |
+| 2027-01-01 | [Un lugar lejos del ruido](/spaces/un-lugar-lejos-del-ruido/) | The channel's page catches up with the last days of December: The Devil All the Time, Desiderata and twenty Shorts |
 | 2026-12-30 | [Baltazar Montenegro](/spaces/baltazar-montenegro/) | New space: "Baltazar Montenegro", the name I sign my raps with and where it comes from, with "El silencio de los buenos" and "El diablo está sin trabajo", their videos and their lyrics |
 | 2026-12-27 | [Blog](/blog/hellblade-senuas-sacrifice-a-love-story/) | New post: "Hellblade: Senua's Sacrifice, a Love Story", Senua's journey and the Norse myths behind it, the short version of my 45-minute video |
 | 2026-12-27 | [Blog](/blog/silver-linings-playbook-the-letter-you-needed/#the-poem) | "Silver Linings Playbook: The Letter You Needed" now holds the video that grew out of it: Longfellow's Excelsior, recited whole |
